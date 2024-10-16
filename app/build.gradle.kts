@@ -77,3 +77,7 @@ dependencies {
     //Serialization
     implementation(libs.kotlinx.serialization.json)
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
